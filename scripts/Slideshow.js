@@ -24,18 +24,21 @@ let DiMax = ImgArray.length;//Default iMax, used for LeftIndex
 const DelayTime = 8000;//3000
 let i = 0;
 
+let pauseSlideshow = 0;
+
 //Sets the initial index to 0 to prevent default image from appearing 
 let currentSlide = document.getElementsByClassName("Image");
 SlideQuery.src=ImgArray[i];
 setAutoIndex();
 
 function setAutoIndex() {
-    autoIndex = window.setTimeout(function autoIndexSlides() {
-      if (i == iMax) {i = 0} else {i = i+1;}
-      let currentSlide = document.getElementsByClassName("Image");
-      SlideQuery.src=ImgArray[i];
-    },DelayTime);
-    reautoIndex = window.setTimeout(setAutoIndex,DelayTime);
+        if (pauseSlideshow != 0) {return;}
+            autoIndex = window.setTimeout(function autoIndexSlides() {
+              if (i == iMax) {i = 0} else {i = i+1;}
+              let currentSlide = document.getElementsByClassName("Image");
+              SlideQuery.src=ImgArray[i];
+            },DelayTime);
+            reautoIndex = window.setTimeout(setAutoIndex,DelayTime);
 }
 
 function cancelAutoindex() {
