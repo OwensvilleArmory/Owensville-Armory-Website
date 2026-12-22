@@ -1,21 +1,21 @@
 const SlideQuery = document.querySelector('.Image');
         
 const ImgArray = [
-  //"https://owensvillearmory.com/Featured_Products/Radical_AR-15_B5.png",
+  //"https://owensvillearmory.com/Featured_Products/Featured_Products/TX22_Flyer.png",        //Waiting for stock
+  //"https://owensvillearmory.com/Featured_Products/Radical_AR-15_B5.png",        //Waiting for stock
+  //"https://owensvillearmory.com/Featured_Products/Featured_Products/GForce_Blade.png",        //Waiting for stock
   "https://owensvillearmory.com/Featured_Products/Ruger_LCP_Max_250th.png",
   "https://owensvillearmory.com/Featured_Products/Shadow_Systems_CR920_Elite.png",
   "https://owensvillearmory.com/Featured_Products/Ruger_RXM_Threaded_Blk.png",
-  //"https://owensvillearmory.com/Featured_Products/GLFA_AR-10.png",
+  //"https://owensvillearmory.com/Featured_Products/GLFA_AR-10.png",                // Waiting for stock
   "https://owensvillearmory.com/Featured_Products/Pioneer_Arms_Hellpup_Pro.png",
   //"https://owensvillearmory.com/Featured_Products/Ruger_Harrier_A2.png",        //Removed until restock
   "https://owensvillearmory.com/Featured_Products/Henry_H1_Classic.png",
   //"https://owensvillearmory.com/Featured_Products/Taurus_GX2.png",        //remove
-  //"https://owensvillearmory.com/Featured_Products/Atrius Development Group FRS.png",
-  "https://owensvillearmory.com/Featured_Products/Taurus_1911.png",
-  //"https://owensvillearmory.com/Featured_Products/Heritage _44_SALE.png",        //remove
+  //"https://owensvillearmory.com/Featured_Products/Taurus_1911.png",
   //"https://owensvillearmory.com/Featured_Products/Diamondback_DBX57.png",
-  "https://owensvillearmory.com/Featured_Products/MAC_5.png",
-  "https://owensvillearmory.com/Featured_Products/Howa_M1500_Stakler_CF.png",
+  //"https://owensvillearmory.com/Featured_Products/MAC_5.png",
+  //"https://owensvillearmory.com/Featured_Products/Howa_M1500_Stakler_CF.png",
   //"https://owensvillearmory.com/Featured_Products/Desert_Eagle_L5.png",
 ]
 
